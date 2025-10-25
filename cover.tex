@@ -1,0 +1,212 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[default]{lato}
+\usepackage[T1]{fontenc}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \href{https://gurjaphajra.me/}{\textbf{\fontsize{25}{25} \scshape Gurjap Hajra}} \\ \vspace{1pt}
+    \small Toronto, ON $|$ \href{mailto:gurjapsinghhajra@gmail.com}{\underline{gurjapsinghhajra@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/gurjap-singh-hajra/}{\underline{LinkedIn: Gurjap Hajra}} $|$
+    \href{https://github.com/GurjapHajra}{\underline{github.com/GurjapHajra}}
+    \small $|$ (647) 514-0320
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Honours Bachelor of Science in Computer Science}{Apr 2026}
+      {York University}{Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{Related Coursework: Data Structures, Computer Organization, Software Tools, Algorithms, Operating Systems}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Software Engineer Intern}{Sep 2024 -- Dec 2024}
+      {Fullscript} {Ottawa, ON}
+      \resumeItemListStart
+        \resumeItem{Led the end-to-end development of a Helm release protection system, managing \textbf{design, implementation, testing}, and stakeholder presentations that improved release reliability and reduced deployment errors by \textbf{25\%}.}
+        \resumeItem{Built a high-performance \textbf{persistent caching} library with advanced \textbf{locking mechanisms and expiration policies}, enhancing data consistency and improving response time by \textbf{20x}.}
+        \resumeItem{Enhanced developer productivity by upgrading internal CLI tooling with \textbf{Golang Cobra}, adding dynamic tab completion and custom commands that cut repetitive typing time by \textbf{50\%}.}
+        \resumeItem{Automated distributed release workflows by integrating \textbf{GitLab webhooks, OpenFaaS, Kubernetes, Helm charts, and AWS S3}, enabling \textbf{horizontal scaling} and boosting operational efficiency by \textbf{500\%}.}
+    \resumeItemListEnd
+
+
+    \resumeSubheading
+      {Software Developer Intern}{May 2023 -- Apr 2024}
+      {Evertz}{Burlington, ON}
+      \resumeItemListStart
+        \resumeItem{ Led a team of three developers to enable safer and faster delivery on an about screen feature for evertz.io SaaS, enhancing the user experience and resulting in \textbf{30\% faster troubleshooting}.}
+        \resumeItem{Worked on Smart-Segmentation service which incorporated \textbf{AWS services, distributed microservices}, infrastructure as code (\textbf{SAM CLI}), unit testing, and \textbf{CI/CD pipeline}.}
+        \resumeItem{Implemented/debugged numerous UI features and components; learned about \textbf{monorepos, trunk-based development and structural design patterns}.}
+        \resumeItem{ Collaborated with \textbf{cross-functional teams} including developers, OAs, and project engineers; researched, made UI and design docs, and iterated on my designs from the team feedback.}
+        \resumeItem{Led meetings with up to \textbf{30 participants} to discuss various software development designs and documentation.}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Web Developer Intern}{Mar 2020 -- Jun 2020}
+      {Planet Ford}{Brampton, ON}
+      \resumeItemListStart
+        \resumeItem{Developed proficiency in web development technologies including HTML, CSS, JavaScript, Python.}
+        \resumeItem{Improved website design and streamlined data migration, enhancing accessibility and efficiency.}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Real Media Holder} $|$ \emph{AngularJS, AWS, NgRx, RxJS, Amplify} $|$ Full Stack}{}
+          \resumeItemListStart
+            \resumeItem{Developed a web app for the storage of authentic media files, featuring exportation with unique identification tags.}
+            \resumeItem{Leveraged \textbf{AWS services including S3, Lambda, and DynamoDB} (NoSQL) for storing, retrieving, and tracking of media files with external metadata.}
+            \resumeItem{Employed \textbf{AWS Amplify} for user management, while integrating SAM CLI for efficient \textbf{CI/CD} workflows.}
+            \resumeItem{Crafted a responsive UI with \textbf{lazy loading} while ensuring efficient application state management with NgRx.}
+          \resumeItemListEnd
+    
+      \resumeProjectHeading
+          {\textbf{Log Scale} $|$ \emph{ReactJs, NodeJs, MongoDB, TypeScript, ExpressJS, AWS} $|$ Front-end}{}
+          \resumeItemListStart
+            \resumeItem{Designed and deployed a front end interactive application to visually present user data on a logarithmic scale.}
+            \resumeItem{Used \textbf{React Hooks, Asynchronous API, Axios, and Redux} for managing and centralizing application state.}
+            \resumeItem{Implemented my Bespoke REST API to store/delete custom user input using \textbf{React Query}.}
+            \resumeItem{Build a REST API that stores data such as (arrays and String) on \textbf{MongoDB} and schemas using \textbf{mongoose}.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{BeeTree API} $|$ \emph{ASP.NET Core, C\#, RESTful APIs, Docker, MySQL} $|$ Back-end}{}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{REST API} which stores client’s social media links with other useful links.}
+            \resumeItem{Tested \textbf{CRUD API} endpoints with \textbf{Postman \& OpenAPI}, created \textbf{Docker} image and deployed to \textbf{Heroku}.}
+          \resumeItemListEnd
+    
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{TECHNICAL SKILLS}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C/C++, SQL, JavaScript, TypeScript, HTML/CSS, XML, Bash, C\#, Go} \\
+     \textbf{Frameworks}{: React, Angular, Flask, JUnit, Material-UI, FastAPI, Cobra, Agile} \\
+     \textbf{Developer Tools}{: Git, Docker, Amazon Web Services, VS Code, Visual Studio, Bazel, IntelliJ, Node.js, GCP, Jira}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
